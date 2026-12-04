@@ -67,7 +67,7 @@ catalogs:
     https-localhost: 4.7.2
     magicast: ^0.5.5
     publint: ^0.3.25
-    rolldown: ~1.3.2
+    rolldown: ~1.3.3
     taze: 21.1.0
     vite: ^8.4.0
     vite-plugin-inspect: ^12.1.0
