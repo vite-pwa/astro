@@ -27,7 +27,7 @@ overrides:
   '@types/node': 'catalog:types'
   chokidar: ^5.0.0
   rolldown: 'catalog:utils'
-  sharp: ^0.35.5
+  sharp: ^0.35.6
   semver: ^7.8.6
   why-is-node-running: 'catalog:utils'
 
@@ -42,9 +42,9 @@ catalogs:
     tsdown: ^0.23.7
   eslint:
     '@antfu/eslint-config': ^9.5.1
-    eslint: ^10.15.0
+    eslint: ^10.16.0
     eslint-plugin-antfu: ^3.3.1
-    eslint-plugin-astro: ^3.2.1
+    eslint-plugin-astro: ^3.2.3
   pwa:
     '@unplugin-pwa/core': ^0.0.10
     '@unplugin-pwa/inspector': ^0.0.10
@@ -55,21 +55,21 @@ catalogs:
     '@vite-pwa/workbox-window': ^8.0.15
   types:
     '@types/debug': ^4.1.13
-    '@types/node': 24.19.2
+    '@types/node': 24.19.4
   typescript:
     typescript: ~6.0.3
   utils:
     '@antfu/ni': ^25.0.0
     '@arethetypeswrong/core': ^0.18.5
-    '@astrojs/node': ^11.1.14
+    '@astrojs/node': ^11.1.15
     '@vitejs/devtools': ^0.7.6
-    astro: ^7.4.13
+    astro: ^7.4.14
     https-localhost: 4.7.2
     magicast: ^0.5.5
     publint: ^0.3.25
-    rolldown: ~1.3.3
+    rolldown: ~1.3.4
     taze: 21.1.0
-    vite: ^8.4.0
+    vite: ^8.4.1
     vite-plugin-inspect: ^12.1.0
     why-is-node-running: 3.2.3
   conflicts_utils_h5_0_9:
